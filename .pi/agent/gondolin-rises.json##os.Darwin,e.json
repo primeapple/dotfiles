@@ -1,7 +1,7 @@
 {
     "_version": 0,
     "guestOnlyDirectories": [
-        "nodeModules"
+        "node_modules"
     ],
     "mounts": [
         "../../.agents/",
