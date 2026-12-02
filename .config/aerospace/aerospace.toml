@@ -117,20 +117,9 @@ gaps.outer.right =      8
     cmd-alt-ctrl-shift-9 = 'workspace 9'
     cmd-alt-ctrl-shift-0 = 'workspace 10'
 
-    cmd-alt-ctrl-1 = 'move-node-to-workspace 1'
-    cmd-alt-ctrl-2 = 'move-node-to-workspace 2'
-    cmd-alt-ctrl-3 = 'move-node-to-workspace 3'
-    cmd-alt-ctrl-4 = 'move-node-to-workspace 4'
-    cmd-alt-ctrl-5 = 'move-node-to-workspace 5'
-    cmd-alt-ctrl-6 = 'move-node-to-workspace 6'
-    cmd-alt-ctrl-7 = 'move-node-to-workspace 7'
-    cmd-alt-ctrl-8 = 'move-node-to-workspace 8'
-    cmd-alt-ctrl-9 = 'move-node-to-workspace 9'
-    cmd-alt-ctrl-0 = 'move-node-to-workspace 10'
-
-    cmd-alt-ctrl-shift-m = 'move-workspace-to-monitor --wrap-around next'
 
     cmd-alt-ctrl-shift-semicolon = 'mode service'
+    cmd-alt-ctrl-shift-m = 'mode movement'
     cmd-alt-ctrl-shift-t = 'mode timetracking'
 
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
@@ -143,10 +132,39 @@ gaps.outer.right =      8
     # sticky is not yet supported https://github.com/nikitabobko/AeroSpace/issues/2
     #s = ['layout sticky tiling', 'mode main']
 
-    alt-shift-h = ['join-with left', 'mode main']
-    alt-shift-j = ['join-with down', 'mode main']
-    alt-shift-k = ['join-with up', 'mode main']
-    alt-shift-l = ['join-with right', 'mode main']
+    h = ['join-with left', 'mode main']
+    j = ['join-with down', 'mode main']
+    k = ['join-with up', 'mode main']
+    l = ['join-with right', 'mode main']
+
+# Movement
+[mode.movement.binding]
+    esc = 'mode main'
+
+    1 = ['move-node-to-workspace 1', 'mode main']
+    2 = ['move-node-to-workspace 2', 'mode main']
+    3 = ['move-node-to-workspace 3', 'mode main']
+    4 = ['move-node-to-workspace 4', 'mode main']
+    5 = ['move-node-to-workspace 5', 'mode main']
+    6 = ['move-node-to-workspace 6', 'mode main']
+    7 = ['move-node-to-workspace 7', 'mode main']
+    8 = ['move-node-to-workspace 8', 'mode main']
+    9 = ['move-node-to-workspace 9', 'mode main']
+    0 = ['move-node-to-workspace 10', 'mode main']
+    
+    h = 'resize width -50'
+    j = 'resize height +50'
+    k = 'resize height -50'
+    l = 'resize width +50'
+    left = 'resize width -50'
+    down = 'resize height +50'
+    up = 'resize height -50'
+    right = 'resize width +50'
+    minus = 'resize smart -50'
+    equal = 'resize smart +50'
+    b = 'balance-sizes'
+
+    m = ['move-workspace-to-monitor --wrap-around next', 'mode main']
 
 # Timetracking
 [mode.timetracking.binding]
