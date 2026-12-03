@@ -1,24 +1,25 @@
 {
-  "lastChangelogVersion": "1.5.2",
+  "lastChangelogVersion": "1.7.0",
   "theme": "dark",
   "modelThinkingLevels": {
-    "amazon-bedrock/global.openai.gpt-6.1-sol": "xhigh",
+    "amazon-bedrock/global.openai.gpt-6.2-sol": "xhigh",
     "global.moonshotai.kimi-k3.1": "medium",
-    "opencode/gpt-6.1-sol": "xhigh"
+    "opencode/gpt-6.2-sol": "xhigh"
   },
   "enabledModels": [
-    "amazon-bedrock/global.openai.gpt-6.1-sol",
+    "amazon-bedrock/global.openai.gpt-6.2-sol",
     "amazon-bedrock/global.openai.gpt-6-luna",
     "amazon-bedrock/global.moonshotai.kimi-k3.1",
     "amazon-bedrock/global.anthropic.claude-opus-5-5",
     "opencode/deepseek-v4.1-flash",
     "opencode/gpt-6-luna",
-    "opencode/gpt-6.1-sol"
+    "opencode/gpt-6.2-sol"
   ],
   "packages": [
     "npm:pi-bedrock-compat@0.1.0",
     "npm:@plannotator/pi-extension",
-    "git:github.com/primeapple/gondolin-rises"
+    "git:github.com/primeapple/gondolin-rises",
+    "git:github.com/primeapple/comment-watcher"
   ],
   "treeFilterMode": "no-tools",
   "extensionChangelogVersions": {
