@@ -1,8 +1,15 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
-# Launch fish if available and not already running
-if command -v fish &> /dev/null && ps -p $PPID -o comm= | grep -qv 'fish' && [[ ${SHLVL} == [1,2] ]]; then
+# Load the Nix profile before looking for Home Manager's fish.
+if [ -r /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh ]; then
+	. /nix/var/nix/profiles/default/etc/profile.d/nix-daemon.sh
+fi
+
+# Launch fish for interactive prompts, not explicit -c commands.
+if [[ -z ${BASH_EXECUTION_STRING+x} && $SHLVL == [12] ]] \
+	&& command -v fish >/dev/null \
+	&& ps -p "$PPID" -o comm= | grep -qv 'fish'; then
 	shopt -q login_shell && LOGIN_OPTION='--login' || LOGIN_OPTION=''
 	exec fish $LOGIN_OPTION
 fi
