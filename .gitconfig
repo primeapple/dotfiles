@@ -36,3 +36,5 @@
     colorMoved = default
 [pull]
 	ff = only
+[trailer "assisted-by"]
+	ifExists = addIfDifferent
