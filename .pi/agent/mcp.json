@@ -1,17 +1,7 @@
 {
   "mcpServers": {
     "atlassian": {
-      "url": "https://mcp.atlassian.com/v2/mcp?tools=all",
-      "exposure": "hidden",
-      "toolExposure": {
-        "getAccessibleAtlassianResources": "codemode",
-        "getJiraIssue": "codemode",
-        "listJiraIssueComments": "codemode",
-        "listJiraIssueChangelogs": "codemode",
-        "listJiraProjects": "codemode",
-        "listJiraIssueTransitions": "codemode",
-        "searchJiraIssuesUsingJql": "codemode"
-      }
+      "url": "https://mcp.atlassian.com/v2/mcp?tools=all"
     },
     "chrome-devtools": {
       "command": "npx",
