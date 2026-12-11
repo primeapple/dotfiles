@@ -183,6 +183,22 @@ return {
             },
         },
         build = './kitty/install-kittens.bash',
-        config = true,
+        opts = function()
+            local block = vim.env.REX_BLOCK
+            if not block or block == '' or vim.fn.executable('rex') ~= 1
+                or vim.env.HERDR_ENV or vim.env.TMUX or vim.env.ZELLIJ then
+                return {}
+            end
+
+            return {
+                at_edge = function(ctx)
+                    local result = vim.system({ 'rex', '--autostart=false', 'focus', '-s', block, ctx.direction },
+                        { text = true }):wait(1000)
+                    if result.code ~= 0 then
+                        vim.notify(vim.trim(result.stderr), vim.log.levels.WARN)
+                    end
+                end,
+            }
+        end,
     }
 }
