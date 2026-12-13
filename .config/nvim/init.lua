@@ -1,6 +1,7 @@
 require('toni.options')
 require('toni.mappings')
 require('toni.autocmds')
+require('toni.native')
 
 local lazypath = vim.fn.stdpath('data') .. '/lazy/lazy.nvim'
 if not (vim.uv or vim.loop).fs_stat(lazypath) then
