@@ -37,7 +37,6 @@ local disabled_built_ins = {
     'logipat',
     'rrhelper',
     'spellfile_plugin',
-    'matchit',
 }
 
 require('lazy').setup('plugins', {

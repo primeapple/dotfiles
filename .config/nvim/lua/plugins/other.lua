@@ -2,21 +2,7 @@ local is_workstation = require('toni.utils').is_workstation
 
 return {
     -------------------- EDITING --------------------
-    {
-        'andymass/vim-matchup',
-        event = 'VeryLazy',
-        ---@type matchup.Config
-        opts = {
-            matchparen = {
-                offscreen = {
-                    method = 'popup',
-                },
-            },
-            treesitter = {
-                stopline = 500,
-            },
-        },
-    },
+    -- % matching is provided by the built-in matchit plugin (re-enabled in init.lua)
     {
         'windwp/nvim-ts-autotag',
         event = { 'BufReadPre', 'BufNewFile' },
