@@ -139,12 +139,6 @@ return {
         keys = { 'v', '<C-v>', { 'V', 'vg_' }, { 'vv', 'V' } },
         config = true,
     },
-    -- TODO pin to hash
-    {
-        'jake-stewart/auto-cmdheight.nvim',
-        lazy = false,
-        config = true,
-    },
     -------------------- MISC --------------------
     -- TODO use option `winfixbuf` for specific buffers
     {
