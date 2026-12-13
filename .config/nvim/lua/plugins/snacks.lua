@@ -35,15 +35,15 @@ return {
             win = {
                 input = {
                     keys = {
-                        ["<C-->"] = { "edit_split", mode = { "i", "n" } },
-                        ["<C-/>"] = { "edit_vsplit", mode = { "i", "n" } },
-                    }
+                        ['<C-->'] = { 'edit_split', mode = { 'i', 'n' } },
+                        ['<C-/>'] = { 'edit_vsplit', mode = { 'i', 'n' } },
+                    },
                 },
                 list = {
                     keys = {
-                        ["<C-->"] = "edit_split",
-                        ["<C-/>"] = "edit_vsplit"
-                    }
+                        ['<C-->'] = 'edit_split',
+                        ['<C-/>'] = 'edit_vsplit',
+                    },
                 },
             },
         },
@@ -68,7 +68,7 @@ return {
             '<leader>fs',
             function()
                 Snacks.picker.smart({
-                    filter = { cwd = true }
+                    filter = { cwd = true },
                 })
             end,
             desc = 'Smart Find Files',
@@ -99,7 +99,7 @@ return {
             '<leader>fo',
             function()
                 Snacks.picker.recent({
-                    filter = { cwd = true }
+                    filter = { cwd = true },
                 })
             end,
             desc = 'Old files',
