@@ -263,6 +263,7 @@ hl.bind("switch:off:Lid Switch", hl.dsp.exec_cmd(home .. "/.config/hypr/scripts/
 -- Applications
 hl.bind(mainMod .. " + RETURN", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("flatpak run org.mozilla.firefox"))
+hl.bind(mainMod .. " + space", hl.dsp.global("anomaly.hex:dictation"))
 
 -- Timetracking submap
 hl.bind(mainMod .. " + T", hl.dsp.submap("timetracking"))
