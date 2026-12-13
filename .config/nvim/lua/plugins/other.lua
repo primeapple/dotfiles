@@ -1,5 +1,8 @@
 local is_workstation = require('toni.utils').is_workstation
 
+-- native smooth scrolling (replaces karb94/neoscroll.nvim), Neovim 0.10+
+vim.o.smoothscroll = true
+
 return {
     -------------------- EDITING --------------------
     {
@@ -142,12 +145,6 @@ return {
     },
 
     -------------------- APPEARANCE --------------------
-    {
-        'karb94/neoscroll.nvim',
-        cond = is_workstation,
-        keys = { '<C-u>', '<C-d>', '<C-b>', '<C-f>', '<C-y>', '<C-e>', 'zt', 'zz', 'zb' },
-        config = true,
-    },
     {
         "catgoose/nvim-colorizer.lua",
         event = "BufReadPre",
