@@ -8,7 +8,6 @@ return {
             'nvim-lua/plenary.nvim',
             'nvim-neotest/neotest-jest',
             'nvim-treesitter/nvim-treesitter',
-            'antoinemadec/FixCursorHold.nvim',
             'marilari88/neotest-vitest',
             {
                 'fredrikaverpil/neotest-golang',
