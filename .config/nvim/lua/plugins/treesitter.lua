@@ -42,7 +42,14 @@ return {
     branch = 'main',
     build = ':TSUpdate',
     dependencies = {
-        'nvim-treesitter/nvim-treesitter-context',
+        -- query-based rewrite of nvim-treesitter-context that works with the
+        -- nvim-treesitter main branch (core treesitter APIs only)
+        {
+            'lewis6991/nvim-treesitter-context',
+            opts = {
+                max_lines = 10,
+            },
+        },
         -- sadly not supported with new Treesitter branch: https://github.com/RRethy/nvim-treesitter-textsubjects/issues/52
         -- 'RRethy/nvim-treesitter-textsubjects',
     },
