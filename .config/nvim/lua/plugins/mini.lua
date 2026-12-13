@@ -31,9 +31,11 @@ return {
             require('mini.comment').setup()
 
             require('mini.cursorword').setup()
-
-            require('mini.hipatterns').setup({
+            local hipatterns = require('mini.hipatterns')
+            hipatterns.setup({
                 highlighters = {
+                    hex_color = hipatterns.gen_highlighter.hex_color(),
+
                     fixme = { pattern = '%s+%f[%w]()FIXME()%f[%W]', group = 'MiniHipatternsFixme' },
                     hack = { pattern = '%s+%f[%w]()HACK()%f[%W]', group = 'MiniHipatternsHack' },
                     warn = { pattern = '%s+%f[%w]()WARN()%f[%W]', group = 'MiniHipatternsHack' },

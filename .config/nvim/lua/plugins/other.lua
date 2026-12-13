@@ -148,20 +148,6 @@ return {
         keys = { '<C-u>', '<C-d>', '<C-b>', '<C-f>', '<C-y>', '<C-e>', 'zt', 'zz', 'zb' },
         config = true,
     },
-    {
-        "catgoose/nvim-colorizer.lua",
-        event = "BufReadPre",
-        opts = {
-            options = {
-                parsers = {
-                    css = true,
-                    names = {
-                        enable = false,
-                    },
-                },
-            },
-        },
-    },
     -- TODO pin to hash
     {
         'mcauley-penney/visual-whitespace.nvim',
