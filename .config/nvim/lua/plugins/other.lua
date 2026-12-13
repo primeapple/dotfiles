@@ -1,17 +1,5 @@
 local is_workstation = require('toni.utils').is_workstation
 
--- keep the cursor off the bottom line at EOF (approximates scrollEOF.nvim)
-vim.api.nvim_create_autocmd({ 'CursorMoved', 'WinScrolled' }, {
-    group = vim.api.nvim_create_augroup('scrolleof', { clear = true }),
-    callback = function()
-        local win = vim.api.nvim_get_current_win()
-        local last = vim.api.nvim_buf_line_count(0)
-        if vim.api.nvim_win_get_cursor(win)[1] == last and vim.fn.line('w$', win) == last then
-            vim.cmd('normal! zz')
-        end
-    end,
-})
-
 return {
     -------------------- EDITING --------------------
     {
