@@ -1,5 +1,10 @@
 local is_workstation = require('toni.utils').is_workstation
 
+-- open URL/file under cursor with the system opener (replaces chrishrb/gx.nvim)
+vim.keymap.set({ 'n', 'x' }, 'gx', function()
+    vim.ui.open(vim.fn.expand('<cfile>'))
+end, { desc = 'Open under cursor' })
+
 return {
     -------------------- EDITING --------------------
     {
@@ -203,15 +208,6 @@ return {
         'Aasim-A/scrollEOF.nvim',
         event = { 'CursorMoved', 'WinScrolled' },
         opts = {},
-    },
-    {
-        'chrishrb/gx.nvim',
-        keys = { { 'gx', '<cmd>Browse<cr>', mode = { 'n', 'x' } } },
-        cmd = { 'Browse' },
-        init = function()
-            vim.g.netrw_nogx = 1 -- disable netrw gx
-        end,
-        config = true,
     },
     {
         'wakatime/vim-wakatime',
