@@ -287,20 +287,4 @@ return {
             })
         end,
     },
-    {
-        'vimpostor/vim-tpipeline',
-        cond = require('toni.utils').is_workstation,
-        enabled = false,
-        event = 'UIEnter',
-        dependencies = { 'rebelot/heirline.nvim' },
-        init = function()
-            vim.cmd('let g:tpipeline_size = &co')
-            vim.g.tpipeline_clearstl = 1
-            vim.g.tpipeline_refreshcmd = 'kitty @ set-tab-title ""'
-            vim.api.nvim_create_autocmd('User', {
-                pattern = 'TpipelineSize',
-                command = 'let g:tpipeline_size = &co',
-            })
-        end,
-    },
 }
