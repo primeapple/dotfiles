@@ -10,7 +10,6 @@ return {
             'nvim-treesitter/nvim-treesitter',
             'antoinemadec/FixCursorHold.nvim',
             'marilari88/neotest-vitest',
-            'mfussenegger/nvim-dap',
             {
                 'fredrikaverpil/neotest-golang',
                 version = '*',
@@ -37,12 +36,6 @@ return {
                 '<leader>rr',
                 with_pre_save(function()
                     require('neotest').run.run_last()
-                end),
-            },
-            {
-                '<leader>rd',
-                with_pre_save(function()
-                    require('neotest').run.run_last({ strategy = 'dap' })
                 end),
             },
             {
