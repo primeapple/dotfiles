@@ -2,7 +2,6 @@ local is_workstation = require('toni.utils').is_workstation
 
 return {
     -------------------- EDITING --------------------
-    -- % matching is provided by the built-in matchit plugin (re-enabled in init.lua)
     {
         'windwp/nvim-ts-autotag',
         event = { 'BufReadPre', 'BufNewFile' },
