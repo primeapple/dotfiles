@@ -76,11 +76,6 @@ return {
             },
         },
         config = function()
-            -- neotest refreshes the focused test on CursorHold, which fires after
-            -- 'updatetime'. Keep it snappy without FixCursorHold.nvim (obsolete
-            -- since Neovim 0.8, neovim/neovim#20198); the plugin only decoupled
-            -- this from swap-file writes, which we accept here.
-            vim.o.updatetime = 250
             require('neotest').setup({
                 adapters = {
                     require('neotest-jest')({
