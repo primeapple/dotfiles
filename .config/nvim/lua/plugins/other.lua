@@ -174,23 +174,6 @@ return {
         lazy = false,
         config = true,
     },
-    {
-        'shortcuts/no-neck-pain.nvim',
-        lazy = false,
-        -- This plugin breaks when used together with snacks.picker
-        -- disabled until https://github.com/shortcuts/no-neck-pain.nvim/issues/511 is fixed
-        enabled = false,
-        keys = { { 'yop', '<cmd>NoNeckPain<cr>' } },
-        version = '*',
-        opts = {
-            autocmds = {
-                enableOnVimEnter = true,
-            },
-            width = 200,
-        },
-        config = true,
-    },
-
     -------------------- MISC --------------------
     -- TODO use option `winfixbuf` for specific buffers
     {
@@ -212,22 +195,5 @@ return {
             vim.g.netrw_nogx = 1 -- disable netrw gx
         end,
         config = true,
-    },
-    {
-        'wakatime/vim-wakatime',
-        enabled = false,
-        -- check if `~/.wakatime.cfg` exists
-        cond = function()
-            local homedir = os.getenv('HOME') or ''
-            local filepath = homedir .. '/' .. '.wakatime.cfg'
-            local f = io.open(filepath, 'r')
-            if f then
-                f:close()
-                return true
-            else
-                return false
-            end
-        end,
-        event = 'VeryLazy',
     },
 }
