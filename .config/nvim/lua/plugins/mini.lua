@@ -34,6 +34,8 @@ return {
 
             require('mini.hipatterns').setup({
                 highlighters = {
+                    -- color preview for hex colors (replaces nvim-colorizer.lua)
+                    hex_color = require('mini.hipatterns').gen_highlighter('hex_color'),
                     fixme = { pattern = '%s+%f[%w]()FIXME()%f[%W]', group = 'MiniHipatternsFixme' },
                     hack = { pattern = '%s+%f[%w]()HACK()%f[%W]', group = 'MiniHipatternsHack' },
                     warn = { pattern = '%s+%f[%w]()WARN()%f[%W]', group = 'MiniHipatternsHack' },
