@@ -9,6 +9,7 @@ return {
 
             require('mini.ai').setup({
                 custom_textobjects = {
+                    s = require('toni.native.subword').ai_spec,
                     g = function()
                         local from = { line = 1, col = 1 }
                         local to = {

@@ -1,25 +1,5 @@
 local is_workstation = require('toni.utils').is_workstation
 
--- camelCase / snake_case aware motions (replace chaoren/vim-wordmotion)
-local subword_start = [[\v(<[A-Z][a-z0-9]*>|<[A-Z]+([a-z0-9])@!|<[a-z0-9]+>|<_+>|<[^A-Za-z0-9_])]]
-local subword_end = [[\v([a-z0-9]+|[A-Z][a-z0-9]*|[A-Z]+|_+|[^A-Za-z0-9_])>]]
-local jump_modes = { 'n', 'o', 'x' }
-vim.keymap.set(jump_modes, '<leader>w', function()
-    vim.fn.search(subword_start, 'W')
-end, { desc = 'Next subword' })
-vim.keymap.set(jump_modes, '<leader>b', function()
-    vim.fn.search(subword_start, 'bW')
-end, { desc = 'Previous subword' })
-vim.keymap.set(jump_modes, '<leader>e', function()
-    vim.fn.search(subword_end, 'W')
-end, { desc = 'End of subword' })
-vim.keymap.set(jump_modes, '<leader>ge', function()
-    vim.fn.search(subword_end, 'bW')
-end, { desc = 'End of previous subword' })
--- aw/iw come from mini.ai's built-in word textobject
-vim.keymap.set({ 'o', 'x' }, '<leader>aw', 'aw', { desc = 'Around word' })
-vim.keymap.set({ 'o', 'x' }, '<leader>iw', 'iw', { desc = 'Inside word' })
-
 return {
     -------------------- EDITING --------------------
     {
