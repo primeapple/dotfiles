@@ -1,5 +1,4 @@
 {
-  "auto-cmdheight.nvim": { "branch": "main", "commit": "82619eab0268f27024e1e0981ec3721a003ab2b7" },
   "auto-save.nvim": { "branch": "main", "commit": "141e5b4cb5df51e659fc039e25d227360f4dffcd" },
   "blink-emoji.nvim": { "branch": "master", "commit": "1ea4ef2e4699ef1a517a56a4e05ceba68c31be68" },
   "blink.cmp": { "branch": "main", "commit": "78336bc89ee5365633bcf754d93df01678b5c08f" },
