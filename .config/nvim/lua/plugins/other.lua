@@ -1,10 +1,5 @@
 local is_workstation = require('toni.utils').is_workstation
 
--- open URL/file under cursor with the system opener (replaces chrishrb/gx.nvim)
-vim.keymap.set({ 'n', 'x' }, 'gx', function()
-    vim.ui.open(vim.fn.expand('<cfile>'))
-end, { desc = 'Open under cursor' })
-
 return {
     -------------------- EDITING --------------------
     {
