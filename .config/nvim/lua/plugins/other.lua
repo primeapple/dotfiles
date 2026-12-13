@@ -1,8 +1,5 @@
 local is_workstation = require('toni.utils').is_workstation
 
--- native smooth scrolling (replaces karb94/neoscroll.nvim), Neovim 0.10+
-vim.o.smoothscroll = true
-
 return {
     -------------------- EDITING --------------------
     {
