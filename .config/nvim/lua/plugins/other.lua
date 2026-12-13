@@ -135,12 +135,6 @@ return {
     },
     -- TODO pin to hash
     {
-        'mcauley-penney/visual-whitespace.nvim',
-        keys = { 'v', '<C-v>', { 'V', 'vg_' }, { 'vv', 'V' } },
-        config = true,
-    },
-    -- TODO pin to hash
-    {
         'jake-stewart/auto-cmdheight.nvim',
         lazy = false,
         config = true,
