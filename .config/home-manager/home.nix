@@ -24,7 +24,6 @@
     delta
     eza
     fd
-    herdr
     htop
     jq
     kopia

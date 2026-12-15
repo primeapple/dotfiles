@@ -1,4 +1,4 @@
--- Herdr shortcuts. The prefix is Ctrl+B; press it twice to send Ctrl+B.
+-- The prefix is Ctrl+B; press it twice to send Ctrl+B.
 local function bind(prefix_key, direct_key, action, args)
   rex.bind("ctrl+b>" .. prefix_key, action, args)
   rex.bind("ctrl+shift+" .. direct_key, action, args)

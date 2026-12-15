@@ -185,8 +185,7 @@ return {
         build = './kitty/install-kittens.bash',
         opts = function()
             local block = vim.env.REX_BLOCK
-            if not block or block == '' or vim.fn.executable('rex') ~= 1
-                or vim.env.HERDR_ENV or vim.env.TMUX or vim.env.ZELLIJ then
+            if not block or block == '' or vim.fn.executable('rex') ~= 1 then
                 return {}
             end
 
