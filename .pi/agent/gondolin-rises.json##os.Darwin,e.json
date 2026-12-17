@@ -5,7 +5,8 @@
     ],
     "mounts": [
         "../../.agents/",
-        "../../.local/state/agents-wishlist/"
+        "../../.local/state/agents-wishlist/",
+        "../../.bb/runtime/global-skills/"
     ],
     "sandboxAgentsFile": "../../.agents/SANDBOX_AGENTS.md",
     "secrets": {
