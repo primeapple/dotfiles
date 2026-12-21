@@ -17,7 +17,6 @@
   ],
   "packages": [
     "npm:pi-bedrock-compat@0.1.0",
-    "npm:@plannotator/pi-extension",
     "git:github.com/primeapple/gondolin-rises",
     "git:github.com/primeapple/comment-watcher"
   ],

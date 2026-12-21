@@ -8,6 +8,7 @@
         "../../.local/state/agents-wishlist/",
         "../../.bb/runtime/global-skills/"
     ],
+    "mountGitWorktreeMetadata": true,
     "sandboxAgentsFile": "../../.agents/SANDBOX_AGENTS.md",
     "secrets": {
         "GH_TOKEN": {
