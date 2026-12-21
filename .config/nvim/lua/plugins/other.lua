@@ -133,15 +133,15 @@ return {
         keys = { '<C-u>', '<C-d>', '<C-b>', '<C-f>', '<C-y>', '<C-e>', 'zt', 'zz', 'zb' },
         config = true,
     },
-    -- TODO pin to hash
     {
         'mcauley-penney/visual-whitespace.nvim',
+        commit = 'd1f8889dd09ca9b07bc3b7af7cd5d1bfb5a7ea71',
         keys = { 'v', '<C-v>', { 'V', 'vg_' }, { 'vv', 'V' } },
         config = true,
     },
-    -- TODO pin to hash
     {
         'jake-stewart/auto-cmdheight.nvim',
+        commit = '82619eab0268f27024e1e0981ec3721a003ab2b7',
         lazy = false,
         config = true,
     },
@@ -152,9 +152,9 @@ return {
         event = 'BufReadPre',
         opts = {},
     },
-    -- TODO pin to hash
     {
         'Aasim-A/scrollEOF.nvim',
+        commit = 'e5199e8036420d2a1d56f54b5e4a85cd21692237',
         event = { 'CursorMoved', 'WinScrolled' },
         opts = {},
     },

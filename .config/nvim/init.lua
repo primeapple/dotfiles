@@ -40,6 +40,10 @@ local disabled_built_ins = {
 }
 
 require('lazy').setup('plugins', {
+    checker = {
+        enabled = true,
+        check_pinned = true,
+    },
     change_detection = {
         enabled = false,
     },
