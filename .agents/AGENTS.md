@@ -13,3 +13,9 @@
 ### Git
 
 - Unless explicitly asked, do not stage changes, create commits, or push to origin.
+
+## Agent skills
+
+- Tracker: use the repo's declared tracker. Read `docs/agents/issue-tracker.md` if present. No tracker? Use `docs/<feature>/spec.md` and `docs/<feature>/issues/<NN>-<slug>.md`. List local blockers under `Blocked by:`.
+- Approved tickets use `ready-for-agent` unless the repo says otherwise.
+- Domain docs: use the best existing glossary in the repo root or `docs/`. Default to `docs/GLOSSARY.md`. ADRs go in `docs/adr/`.
