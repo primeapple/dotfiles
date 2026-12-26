@@ -1,0 +1,17 @@
+{
+  "lastChangelogVersion": "1.7.0",
+  "theme": "dark",
+  "modelThinkingLevels": {
+    "opencode/gpt-6.2-sol": "xhigh"
+  },
+  "enabledModels": [
+    "opencode/deepseek-v4.1-flash",
+    "opencode/gpt-6-luna",
+    "opencode/gpt-6.2-sol"
+  ],
+  "packages": [
+    "git:github.com/primeapple/gondolin-rises",
+    "git:github.com/primeapple/comment-watcher"
+  ],
+  "treeFilterMode": "no-tools"
+}
