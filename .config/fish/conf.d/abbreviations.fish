@@ -186,6 +186,7 @@ if status --is-interactive
     abbr --add gsw git switch
     abbr --add guw git unwip
     abbr --add gwi git wip
+    abbr --add gwtl git worktree list
 
     # only yadm
     abbr --add yse 'yadm diff --name-only | awk -v home=(echo $HOME) \'{print home "/" $1}\' | zf | xargs --no-run-if-empty yadm add'
