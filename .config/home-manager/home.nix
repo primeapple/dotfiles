@@ -100,16 +100,6 @@
     plugins = [
         { name = "async-prompt"; src = pkgs.fishPlugins.async-prompt.src; }
         { name = "autopair"; src = pkgs.fishPlugins.autopair.src; }
-        {
-            name = "worktree";
-            src = pkgs.fetchFromGitHub {
-                owner = "primeapple";
-                repo = "worktree.fish";
-                rev = "00d21a1ccb4dae234aa3f0119baf68b5bb976b76";
-                sha256 = "sha256-JQS6MWK4bYzjVfsIf9kUcmNEkqSA2EHdUUEDp1tMTbU=";
-            };
-        }
-        { name = "z"; src = pkgs.fishPlugins.z.src; }
     ];
   };
 }
