@@ -86,8 +86,6 @@
       set fish_greeting 'Welcome to fish 🐟'
       set fish_features qmark-noglob
 
-      echo y | fish_config theme save kanagawa
-
       set -g fish_key_bindings fish_hybrid_key_bindings
 
       # default is 50 iirc
