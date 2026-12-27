@@ -186,20 +186,9 @@ if status --is-interactive
     abbr --add gsw git switch
     abbr --add guw git unwip
     abbr --add gwi git wip
-    abbr --add gwtl git worktree list
 
     # only yadm
     abbr --add yse 'yadm diff --name-only | awk -v home=(echo $HOME) \'{print home "/" $1}\' | zf | xargs --no-run-if-empty yadm add'
-
-    # worktree.fish
-    abbr --add wtc worktree create
-    abbr --add wtcl worktree clean
-    abbr --add wti worktree init
-    abbr --add wtm worktree switch main
-    abbr --add wtp worktree park
-    abbr --add wtr worktree switch review
-    abbr --add wts worktree switch
-    abbr --add wtw worktree switch work
 
     # home-manager
     abbr --add hms home-manager switch --impure --flake ~/.config/home-manager#toni

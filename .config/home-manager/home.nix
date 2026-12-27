@@ -98,20 +98,62 @@
       if command -v bm >/dev/null
           command bm init fish | source
       end
+
+      # autopair: event handlers that must be registered at startup.
+      # All other _autopair_* functions are autoloaded from functions/
+      # on first key press, not at startup.
+      function _autopair_key_bindings --description "Bind autopair's keys" --on-event fish_prompt
+          set --local mode insert
+          set --local presets "$(bind --preset --mode insert)"
+
+          if test -z "$presets"
+              set mode default
+              set presets "$(bind --preset --mode default)"
+          end
+
+          test "$presets" = "$_autopair_presets" && return
+
+          set --global _autopair_presets $presets
+
+          _autopair_erase_key_bindings
+
+          for key in '(' '[' '{' '"' "'" ')' ']' '}'
+              bind --user --mode $mode $key &>/dev/null && continue
+              bind --mode $mode $key begin-undo-group \
+                  '_autopair_dispatch set_line' self-insert \
+                  '_autopair_dispatch insertion' end-undo-group
+          end
+
+          string split \n -- $presets | while read --tokenize --list tokens
+              argparse --stop-nonopt preset M= -- $tokens[2..] || continue
+
+              set --query argv[1] || continue
+              set --local key $argv[1]
+              set --local commands $argv[2..]
+
+              bind --user --mode $mode $key &>/dev/null && continue
+
+              switch "$commands"
+                  case 'complete*'
+                      bind --mode $mode $key \
+                          '_autopair_dispatch complete' $commands \
+                          '_autopair_dispatch completion'
+                  case '*delete*' '*kill*'
+                      bind --mode $mode $key \
+                          '_autopair_dispatch set_line' $commands \
+                          '_autopair_dispatch deletion'
+              end
+          end
+      end
+
+      function _autopair_uninstall --on-event autopair_uninstall
+          _autopair_erase_key_bindings
+          functions --erase (functions --all | string match -- '_autopair_*')
+          set --erase _autopair_model _autopair_presets
+      end
     '';
     plugins = [
         { name = "async-prompt"; src = pkgs.fishPlugins.async-prompt.src; }
-        { name = "autopair"; src = pkgs.fishPlugins.autopair.src; }
-        {
-            name = "worktree";
-            src = pkgs.fetchFromGitHub {
-                owner = "primeapple";
-                repo = "worktree.fish";
-                rev = "00d21a1ccb4dae234aa3f0119baf68b5bb976b76";
-                sha256 = "sha256-JQS6MWK4bYzjVfsIf9kUcmNEkqSA2EHdUUEDp1tMTbU=";
-            };
-        }
-        { name = "z"; src = pkgs.fishPlugins.z.src; }
     ];
   };
 }
