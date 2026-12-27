@@ -99,7 +99,7 @@
           command bm init fish | source
       end
 
-      # autopair: event handlers that must be registered at startup.
+      # autopair: key binding setup must run at startup (--on-event fish_prompt).
       # All other _autopair_* functions are autoloaded from functions/
       # on first key press, not at startup.
       function _autopair_key_bindings --description "Bind autopair's keys" --on-event fish_prompt
@@ -144,12 +144,6 @@
                           '_autopair_dispatch deletion'
               end
           end
-      end
-
-      function _autopair_uninstall --on-event autopair_uninstall
-          _autopair_erase_key_bindings
-          functions --erase (functions --all | string match -- '_autopair_*')
-          set --erase _autopair_model _autopair_presets
       end
     '';
     plugins = [
