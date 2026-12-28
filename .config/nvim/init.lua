@@ -41,7 +41,7 @@ local disabled_built_ins = {
 
 require('lazy').setup('plugins', {
     checker = {
-        enabled = true,
+        enabled = false,
         check_pinned = true,
     },
     change_detection = {
