@@ -5,6 +5,7 @@
     "opencode/gpt-6.2-sol": "xhigh"
   },
   "enabledModels": [
+    "mistral/zai-glm-5-3",
     "opencode/deepseek-v4.1-flash",
     "opencode/gpt-6-luna",
     "opencode/gpt-6.2-sol"
